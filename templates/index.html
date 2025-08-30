@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block head %}
+<title>Dunst-logger</title>
+{% endblock %}
+
+{% block body %}
+<body>
+    <header class="header">
+        <h1>Dunst logger</h1>
+    </header>
+
+    <div class="controls">
+        <select id="session-select">
+            <option value="">Select a session</option>
+        </select>
+        <input autocomplete="off" oninput="searchTrigger(this)"/>
+    </div>
+    
+    <div class="sorting">
+        <button onclick="changeSortFieldName(this)">App name</button>
+        <div>
+            <label for="ascending-descending">
+                <img id="order-icon" class="order-icon" 
+                src="{{ url_for('static', filename='media/up.svg') }}" 
+                data-up="{{ url_for('static', filename='media/up.svg') }}" 
+                data-down="{{ url_for('static', filename='media/down.svg') }}">
+            </label>
+            <input autocomplete="off" onchange="changeAscendingOrder(this)" id="ascending-descending" class="ascending-descending" type="checkbox"/>
+        </div>
+        <button onclick="changeSortFieldName(this)">Urgency</button>
+    </div>
+
+    <div class="notifications" id="notifications"></div>
+</body>
+{% endblock %}

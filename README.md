@@ -56,13 +56,18 @@ env\Scripts\activate
 # On macOS/Linux
 source env/bin/activate
 ```
-2. Start log_history.py
+2. Start log_history.py and run server
 ```bash
 python log_history.py
-```
-3. Start local server
-```bash
 python server.py
+```
+3. Or run start.sh
+```bash
+./start.sh
+```
+4. Stop python instances or run end.sh to stop
+```bash
+./end.sh
 ```
 
 # Contributing

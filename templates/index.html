@@ -19,6 +19,8 @@
     
     <div class="sorting">
         <button onclick="changeSortFieldName(this)">App name</button>
+        <button onclick="changeSortFieldName(this)">Urgency</button>
+        <button onclick="changeSortFieldName(this)">TimeStamp</button>
         <div>
             <label for="ascending-descending">
                 <img id="order-icon" class="order-icon" 
@@ -28,7 +30,6 @@
             </label>
             <input autocomplete="off" onchange="changeAscendingOrder(this)" id="ascending-descending" class="ascending-descending" type="checkbox"/>
         </div>
-        <button onclick="changeSortFieldName(this)">Urgency</button>
     </div>
 
     <div class="notifications" id="notifications"></div>

@@ -45,6 +45,8 @@ body {
     font-size: 1rem;
     border: 2px solid var(--secondary-color);
     border-radius: 6px;
+    width: 200px;
+    box-sizing: border-box;
 }
 
 .controls select:hover {
@@ -57,6 +59,8 @@ body {
     font-size: 1rem;
     border: 2px solid var(--secondary-color);
     border-radius: 6px;
+    width: 200px;
+    box-sizing: border-box;
 }
 
 .sorting input:hover {

@@ -2,7 +2,7 @@
     --text-color: #f6dbfa;
     --background-color: #130315;
     --primary-color: #e789ee;
-    --secondary-color: #891427;
+    --secondary-color: #ffc2cc;
     --accent-color: #df3223;
 
     --low-color: #6A6A6A;
@@ -82,6 +82,7 @@ button {
     font-size: 1rem;
     border: 2px solid var(--secondary-color);
     border-radius: 6px;
+    width: 7rem;
 }
 
 button:hover {
@@ -102,11 +103,10 @@ img {
 }
 
 .notification-card {
-    border-radius: 8px;
-    border: 2px solid var(--color-border);
+    border-radius: 6px;
+    border: 2px solid var(--secondary-color);
     padding: 15px;
-
-    margin-bottom: 15px;
+    margin-bottom: 1rem;
 }
 
 .notification-low {
@@ -127,6 +127,11 @@ a {
 
 @media (max-width: 48rem) {
     .controls {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .sorting {
         flex-direction: column;
         gap: 1rem;
     }

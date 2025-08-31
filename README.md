@@ -10,6 +10,7 @@ A personal dunst notifications logger with a simple server on flask to display d
 - [Table of Contents](#table-of-contents)
 - [Features:](#features)
 - [Installation](#installation)
+- [Usage](#usage)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -42,11 +43,24 @@ env\Scripts\activate
 # On macOS/Linux
 source env/bin/activate
 ```
-5. Start log_history.py
+5. Download requirements
+```bash
+pip install -r requirements.txt
+```
+
+# Usage 
+1. Activate virtual environment
+```bash
+# On Windows
+env\Scripts\activate
+# On macOS/Linux
+source env/bin/activate
+```
+2. Start log_history.py
 ```bash
 python log_history.py
 ```
-6. Start local server
+3. Start local server
 ```bash
 python server.py
 ```
